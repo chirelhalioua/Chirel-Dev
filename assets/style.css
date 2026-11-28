@@ -443,3 +443,10 @@ body.theme-dark .services-cta{background:var(--warm);border-color:var(--line)}
   .method-point{width:clamp(90px,28%,96px);padding:10px 13px;gap:7px;font-size:.61rem;line-height:1.25}
   .method-number{font-size:.54rem}
 }
+
+/* Services : sections mieux différenciées et espacements resserrés */
+.services-section{background:var(--warm)}
+.method-section{background:var(--bg)}
+@media(max-width:760px){
+  .services-section{padding-top:26px;padding-bottom:30px}
+}
