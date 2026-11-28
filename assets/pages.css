@@ -4,3 +4,9 @@
 .hero-extra-links a{color:var(--purple);font-weight:700;text-decoration:none}
 .hero-extra-links a:hover{text-decoration:underline}
 @media(max-width:760px){.hero-extra-links{justify-content:center;margin-top:13px;font-size:.78rem}}
+
+/* Carte de visite Chirel Dev sur la page d’accueil */
+.home-business-card{padding:18px 0 58px;background:var(--bg)}
+.home-business-card-wrap{display:flex;justify-content:center}
+.home-business-card .business-card{width:min(100%,390px)}
+@media(max-width:760px){.home-business-card{padding:8px 0 42px}}
