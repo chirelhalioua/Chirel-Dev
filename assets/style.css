@@ -436,3 +436,10 @@ body.theme-dark .services-cta{background:var(--warm);border-color:var(--line)}
   .method-orbit{width:min(100%,300px)}
   .method-point{width:clamp(78px,26%,88px)}
 }
+
+/* Cercles de méthode : donner plus d’air aux intitulés sur mobile */
+@media(max-width:600px){
+  .method-orbit{width:min(100%,340px)}
+  .method-point{width:clamp(90px,28%,96px);padding:10px 13px;gap:7px;font-size:.61rem;line-height:1.25}
+  .method-number{font-size:.54rem}
+}
