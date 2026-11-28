@@ -21,3 +21,10 @@
 .services-cta .malt-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 17px;border:1px solid var(--purple);border-radius:12px;color:var(--purple);font-weight:800;text-decoration:none;transition:background .2s,color .2s}
 .services-cta .malt-link:hover{background:var(--purple);color:#fff}
 @media(max-width:760px){.services-cta .malt-link{width:100%}}
+
+/* Services : réduire le vide sous l’introduction sur mobile */
+@media(max-width:760px){
+  body:has(.services-section) .page-intro{padding:38px 0 18px;background:var(--soft)}
+  body:has(.services-section) .page-intro h1{margin-bottom:12px}
+  body:has(.services-section) .page-intro>.wrap>p:last-child{line-height:1.55}
+}
