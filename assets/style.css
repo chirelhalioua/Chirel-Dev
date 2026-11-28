@@ -425,3 +425,14 @@ body.method-modal-open{overflow:hidden}
 body.theme-dark .service-card{background:var(--surface);border-color:var(--line)}
 body.theme-dark .services-cta{background:var(--warm);border-color:var(--line)}
 @media(max-width:760px){.services-section{padding:54px 0}.services-grid{grid-template-columns:1fr;gap:12px}.service-card{min-height:0;padding:21px}.services-cta{align-items:flex-start;flex-direction:column}}
+
+/* Services mobile : rapprocher la méthode du bloc de contact et compacter l’orbite */
+@media(max-width:760px){
+  .services-section{padding-bottom:28px}
+  .method-section{padding-top:28px}
+  .method-visual{margin-top:14px;gap:14px}
+}
+@media(max-width:600px){
+  .method-orbit{width:min(100%,300px)}
+  .method-point{width:clamp(78px,26%,88px)}
+}
