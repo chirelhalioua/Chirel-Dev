@@ -12,7 +12,7 @@
 @media(max-width:760px){.home-business-card{padding:8px 0 42px}}
 
 /* Carte de visite : section indépendante en bas de l’accueil */
-.home-business-card-section{padding:58px 0 72px;background:var(--warm)}
+.home-business-card-section{padding:58px 0 72px;background:var(--purple-soft)}
 .home-business-card-section .home-business-card-wrap{display:flex;justify-content:center}
 .home-business-card-section .business-card{width:min(100%,390px);margin:0 auto}
 @media(max-width:760px){.home-business-card-section{padding:42px 0 54px}}
