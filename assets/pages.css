@@ -16,3 +16,8 @@
 .home-business-card-section .home-business-card-wrap{display:flex;justify-content:center}
 .home-business-card-section .business-card{width:min(100%,390px);margin:0 auto}
 @media(max-width:760px){.home-business-card-section{padding:42px 0 54px}}
+
+/* Lien Malt dans le bloc de contact des services */
+.services-cta .malt-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 17px;border:1px solid var(--purple);border-radius:12px;color:var(--purple);font-weight:800;text-decoration:none;transition:background .2s,color .2s}
+.services-cta .malt-link:hover{background:var(--purple);color:#fff}
+@media(max-width:760px){.services-cta .malt-link{width:100%}}
