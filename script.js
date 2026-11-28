@@ -65,7 +65,7 @@
     if (event.key === "Escape" && methodDetail && !methodDetail.hidden) closeMethodModal();
   });
 
-  const slides = $("[data-project-slide], .gallery-project");
+  const slides = $$("[data-project-slide]");
   const filters = $$("[data-project-filter]");
   let current = 0;
   let activeFilter = "all";
